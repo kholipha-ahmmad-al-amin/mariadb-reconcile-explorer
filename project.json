@@ -1,0 +1,17 @@
+{
+  "number": 479,
+  "name": "mariadb-reconcile-explorer",
+  "title": "MariaDB Reconcile Explorer",
+  "niche": "invoice and payment reconciliation",
+  "target_user": "finance operations",
+  "primary_skill": "MariaDB SQL",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for invoice and payment reconciliation.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain mariadb-reconcile addresses invoice and payment reconciliation; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 48,
+  "workflow_index": 9
+}
